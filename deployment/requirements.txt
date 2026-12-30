@@ -49,7 +49,7 @@ pytest==9.0.3
 # Stage 02 ingestion, Stage 03 profiling, Stage 04 reporting
 # ==============================================================================
 pandas==2.2.2
-pyarrow==23.0.1
+pyarrow==26.0.1
 requests==2.33.0
 
 
